@@ -1,0 +1,2 @@
+21:56:01.269 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest***
+21:56:13.834 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest - test failed..
